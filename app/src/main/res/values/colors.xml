@@ -1,10 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="md_primary">#0B57D0</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#D3E3FD</color>
+    <color name="md_on_primary_container">#041E49</color>
+    <color name="md_secondary">#006A6A</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#9CF1F0</color>
+    <color name="md_on_secondary_container">#002020</color>
+    <color name="md_surface">#F8FAFD</color>
+    <color name="md_surface_container">#EEF2F8</color>
+    <color name="md_surface_card">#FFFFFF</color>
+    <color name="md_on_surface">#1B1C1E</color>
+    <color name="md_on_surface_variant">#5C5F66</color>
+    <color name="md_outline">#D4D8E0</color>
+    <color name="md_error">#B3261E</color>
+
+    <color name="status_sent_bg">#DCFCE7</color>
+    <color name="status_sent_text">#166534</color>
+    <color name="status_failed_bg">#FEE2E2</color>
+    <color name="status_failed_text">#991B1B</color>
+    <color name="warning_bg">#FEF3C7</color>
+    <color name="warning_text">#92400E</color>
 </resources>
