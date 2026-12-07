@@ -1,3 +1,94 @@
 <resources>
     <string name="app_name">ForwardSMS</string>
+
+    <!-- Main screen -->
+    <string name="master_title">Otomatik SMS Yönlendirme</string>
+    <string name="master_status_active_count">Aktif • %1$d kural çalışıyor</string>
+    <string name="master_status_active_none">Aktif • Henüz aktif kural yok</string>
+    <string name="master_status_paused">Duraklatıldı • Gelen SMS\'ler yönlendirilmiyor</string>
+
+    <string name="permission_banner_title">SMS izinleri gerekli</string>
+    <string name="permission_banner_body">Gelen SMS\'leri otomatik yönlendirmek için SMS Alma ve Gönderme izinlerini onaylayın.</string>
+    <string name="permission_banner_action">İzin Ver</string>
+    <string name="permission_granted_toast">SMS izinleri verildi</string>
+    <string name="permission_denied_toast">SMS yönlendirme için izinler gerekli</string>
+
+    <string name="tab_rules">Kurallar</string>
+    <string name="tab_history">Geçmiş</string>
+    <string name="fab_new_rule">Yeni Kural</string>
+
+    <!-- Empty states -->
+    <string name="rules_empty_title">Henüz yönlendirme kuralı yok</string>
+    <string name="rules_empty_subtitle">Sağ alttaki "Yeni Kural" butonuna basarak gelen SMS\'leri istediğiniz numaraya yönlendirebilirsiniz.</string>
+    <string name="history_empty_title">Henüz yönlendirilen SMS yok</string>
+    <string name="history_empty_subtitle">Kurallarla eşleşen SMS\'ler otomatik olarak yönlendirildiğinde burada listelenecektir.</string>
+
+    <!-- Rule item -->
+    <string name="rule_sender_wildcard">Tüm Numaralar (*)</string>
+    <string name="rule_from_format">Gelen: %1$s</string>
+    <string name="rule_to_format">Giden: %1$s</string>
+    <string name="rule_keyword_format">Anahtar kelime: %1$s</string>
+    <string name="rule_keyword_all">Tüm mesajlar</string>
+    <string name="rule_include_sender_badge">Gönderen bilgisi eklenir</string>
+    <string name="rule_raw_message_badge">Sadece mesaj metni</string>
+    <string name="cd_edit_rule">Kuralı düzenle</string>
+    <string name="cd_delete_rule">Kuralı sil</string>
+    <string name="cd_pick_contact">Rehberden seç</string>
+
+    <!-- Add / Edit dialog -->
+    <string name="dialog_add_rule_title">Yeni Kural Ekle</string>
+    <string name="dialog_edit_rule_title">Kuralı Düzenle</string>
+    <string name="hint_label">Etiket (İsteğe bağlı, örn. Banka OTP)</string>
+    <string name="checkbox_all_senders">Tüm numaralardan gelen SMS\'leri yönlendir (*)</string>
+    <string name="hint_receive_no">Gelen Numara / Gönderen (örn. +90555… veya GARANTI)</string>
+    <string name="hint_forward_no">Giden Numara (Yönlendirilecek numara)</string>
+    <string name="hint_keyword">Anahtar Kelime Filtresi (İsteğe bağlı, virgülle ayırın)</string>
+    <string name="switch_include_sender">Gönderen numarasını mesaja ekle</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_cancel">İptal</string>
+
+    <!-- Validation & feedback -->
+    <string name="error_receive_required">Gelen numara veya gönderen adı girin</string>
+    <string name="error_forward_required">Geçerli bir yönlendirme numarası girin</string>
+    <string name="error_same_number">Gelen ve giden numara aynı olamaz</string>
+    <string name="error_duplicate_rule">Bu kural zaten mevcut</string>
+    <string name="msg_rule_added">Yeni kural eklendi</string>
+    <string name="msg_rule_updated">Kural güncellendi</string>
+    <string name="msg_rule_deleted">Kural silindi</string>
+    <string name="action_undo">Geri Al</string>
+    <string name="msg_contact_pick_failed">Seçilen kişiden telefon numarası alınamadı</string>
+
+    <!-- Menu -->
+    <string name="menu_test_rules">Kural Testi</string>
+    <string name="menu_notifications">Bildirimler</string>
+    <string name="menu_clear_logs">Geçmişi Temizle</string>
+    <string name="msg_logs_cleared">Yönlendirme geçmişi temizlendi</string>
+    <string name="dialog_clear_logs_title">Geçmişi Temizle</string>
+    <string name="dialog_clear_logs_message">Tüm yönlendirme geçmişi silinsin mi?</string>
+    <string name="action_clear">Temizle</string>
+
+    <!-- Test Rule dialog -->
+    <string name="dialog_test_title">Kural Testi (Simülasyon)</string>
+    <string name="hint_test_sender">Örnek Gönderen (örn. +905551234567 veya BANKA)</string>
+    <string name="hint_test_message">Örnek SMS Metni (örn. Doğrulama kodunuz: 123456)</string>
+    <string name="action_run_test">Test Et</string>
+    <string name="action_close">Kapat</string>
+    <string name="test_prompt_hint">Bir gönderen ve örnek mesaj girip "Test Et" butonuna basın. Gerçek SMS gönderilmez.</string>
+    <string name="test_no_match">Aktif kurallarla eşleşme bulunamadı.</string>
+    <string name="test_forwarding_paused_note">Not: Ana yönlendirme anahtarı şu an kapalı, ancak aktif kurallar aşağıda simüle edildi:</string>
+    <string name="test_match_header">%1$d hedefe yönlendirilecek:</string>
+    <string name="test_match_item">→ %1$s\n%2$s</string>
+
+    <!-- Log item -->
+    <string name="log_status_sent">Gönderildi</string>
+    <string name="log_status_failed">Başarısız</string>
+    <string name="log_route_format">%1$s → %2$s</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Yönlendirme Bildirimleri</string>
+    <string name="notif_channel_desc">Otomatik SMS yönlendirme sonuçlarını gösterir</string>
+    <string name="notif_title_sent">SMS Yönlendirildi</string>
+    <string name="notif_title_failed">SMS Yönlendirme Başarısız</string>
+    <string name="notif_body_route">%1$s → %2$s</string>
+    <string name="error_send_sms_permission">SEND_SMS izni verilmemiş</string>
 </resources>
